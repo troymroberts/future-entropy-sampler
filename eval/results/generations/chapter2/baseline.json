@@ -1,0 +1,27 @@
+{
+  "arm": "baseline",
+  "knobs": {
+    "alpha": -1.0,
+    "seed": 101
+  },
+  "usage": {
+    "prompt_tokens": 193,
+    "completion_tokens": 5154,
+    "total_tokens": 5347
+  },
+  "sampler": {
+    "alpha": -1.0,
+    "wave_amp": 0.0,
+    "wave_period": 60.0,
+    "topk": 20,
+    "topn": 30,
+    "min_p": 0.05000000074505806,
+    "temperature": 1.0,
+    "score_temp": 1.0,
+    "fe_mode": "every",
+    "min_tokens": 4500,
+    "boundary_steps": 0
+  },
+  "seconds": 206.8,
+  "finish_reason": "stop"
+}

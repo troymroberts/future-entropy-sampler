@@ -1,0 +1,12 @@
+{
+"chain_of_thought_reasoning": "Both pieces hit the same beats (Trevi near-miss, courier vs academic, guided-tour montage, hilltop/rooftop scene, parting) and even independently invented near-identical details (a midnight Trastevere chase backstory for the scratch, a 'surgeon' simile for her driving), so differentiation comes down to execution. A0493 resolves with a full kiss and a 'tomorrow' promise, keeping Alessandra's theft (a lighter) entirely secret from Ben throughout - this matches the prompt's instruction that her kleptomania is 'a detail she doesn't explicitly reveal' more faithfully. A0488 resolves ambiguously (she rides off, 'maybe'), which fits the prompt's 'or not - your choice' culmination option, but it has Alessandra hand Ben the stolen bell and openly say 'some things are worth stealing' - an explicit reveal of the theft/kleptomania that runs against the prompt's specific instruction that it stay unrevealed. However, that same payoff (theft object becomes a parting gift) gives A0488 tighter plot coherence and a more original, character-revealing button than A0493's lighter, which is introduced and then dropped with no narrative payoff. A0488 also has more textured, specific sense of place (Testaccio rooftop, frying artichokes, illegal limoncello cellar, laundry like prayer flags) versus A0493's more generic 'hidden basement bar' and 'boutique.' A0488 also gives Ben a more specific, less generic character beat ('I like order... I like knowing where the boundaries are') compared to A0493's more stock 'seeing Rome for the first time' epiphany. On prose density, both are moderately over-written, but A0488 tends to stack more similes/metaphors per sentence in its montage paragraphs (four figurative flourishes in four sentences at one point) while A0493's equivalent passages lean more on literal action description, making it marginally less poetically overloaded and verbose. Both scripts lean on the manic-pixie-dream-girl archetype and stock 'boundaries/rules' romance dialogue, but A0493's climax (a fated, tension-releasing full kiss described as 'collision... surrender') is the more conventional romance-novel cliché versus A0488's open-ended, slightly subverted parting.",
+"character_authenticity_insight": "A0488++",
+"interesting_original": "A0488++",
+"writing_quality": "A0488+",
+"coherence": "A0488+++",
+"instruction_following": "A0493+++",
+"world_and_atmosphere": "A0488++",
+"avoids_cliches": "A0488+",
+"avoids_verbosity": "A0493+",
+"avoids_poetic_overload": "A0493++"
+}

@@ -1,0 +1,15 @@
+{
+  "arm": "wave",
+  "knobs": {
+    "alpha": 0.3,
+    "wave_amp": 0.7,
+    "wave_period": 120.0
+  },
+  "usage": {
+    "prompt_tokens": 101,
+    "completion_tokens": 2786,
+    "total_tokens": 2887
+  },
+  "seconds": 291.5,
+  "finish_reason": "stop"
+}

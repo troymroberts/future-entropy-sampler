@@ -1,0 +1,28 @@
+{
+  "arm": "sb10",
+  "knobs": {
+    "alpha": 1.0,
+    "fe_mode": "sentence",
+    "seed": 103
+  },
+  "usage": {
+    "prompt_tokens": 193,
+    "completion_tokens": 4637,
+    "total_tokens": 4830
+  },
+  "sampler": {
+    "alpha": 1.0,
+    "wave_amp": 0.0,
+    "wave_period": 60.0,
+    "topk": 20,
+    "topn": 30,
+    "min_p": 0.05000000074505806,
+    "temperature": 1.0,
+    "score_temp": 1.0,
+    "fe_mode": "sentence",
+    "min_tokens": 4500,
+    "boundary_steps": 485
+  },
+  "seconds": 226.4,
+  "finish_reason": "stop"
+}

@@ -1,0 +1,11 @@
+set(TARGET llama-future-entropy)
+add_executable(${TARGET} future-entropy.cpp)
+install(TARGETS ${TARGET} RUNTIME)
+target_link_libraries(${TARGET} PRIVATE llama ${CMAKE_THREAD_LIBS_INIT})
+target_compile_features(${TARGET} PRIVATE cxx_std_17)
+
+set(TARGET2 llama-future-entropy-server)
+add_executable(${TARGET2} future-entropy-server.cpp)
+install(TARGETS ${TARGET2} RUNTIME)
+target_link_libraries(${TARGET2} PRIVATE llama cpp-httplib ${CMAKE_THREAD_LIBS_INIT})
+target_compile_features(${TARGET2} PRIVATE cxx_std_17)

@@ -1,0 +1,13 @@
+{
+  "arm": "baseline",
+  "knobs": {
+    "alpha": -1.0
+  },
+  "usage": {
+    "prompt_tokens": 101,
+    "completion_tokens": 2741,
+    "total_tokens": 2842
+  },
+  "seconds": 282.9,
+  "finish_reason": "stop"
+}

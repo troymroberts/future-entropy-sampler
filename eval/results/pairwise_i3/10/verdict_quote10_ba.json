@@ -1,0 +1,12 @@
+{
+"chain_of_thought_reasoning": "Both pieces nail the premise: a reformed white-hat hacker on a promising MTG-fueled date whose compulsive vulnerability-spotting derails things when he critiques his date's phone unlock pattern, followed by an attempted repair. Card authenticity is a key differentiator for a prompt built around nerd-fandom specificity: A0493 names real, well-known Magic cards (Teferi, Time Raveler; Swords to Plowshares; Ghalta, Primal Hunger) and ties each explicitly to an inferred play-style trait ('risk-averse... high patience', 'pivot to aggression... hidden streak of impulsivity'), directly satisfying the instruction to catalog cards that reveal strategy preferences. A0488 names Teferi and Lightning Bolt but pads its catalog with 'smite,' which isn't an actual Magic card, and its third numbered 'Entry' abandons cards entirely to log Maya's trust level instead — a lapse in its own established device. A0493 also builds a richer physical/atmospheric world (HVAC bearing rattle, a misaligned Grade-2 deadbolt) alongside the digital detail, and its ending — offering to fix her lock, gamifying the tension with a dessert wager, and resisting the urge to Rickroll the guest Wi-Fi — gives a slightly more developed comic resolution arc than A0488's return to banter. However, A0493 opens with 'the candlelight is doing a lot of heavy lifting' and 'we've hit the gold mine,' two well-worn idiomatic clichés, while A0488's metaphors, though occasionally more overwrought (the mixed 'fragile bridge that I just drove a tank over,' a triple-stacked metaphor in its opening paragraph), are less generic/idiomatic. A0493 also leans harder into piled-on technical jargon (frequency oscillation, bearing wear, deadbolt grade, millimeter misalignment) which edges toward show-offy vocabulary more than A0488's comparatively leaner technical asides. Both largely honor the 'almost entirely internal monologue' instruction to a similar (imperfect) degree, using comparable amounts of dialogue. Overall A0493 is stronger on authenticity, originality, coherence, instruction-following, and atmosphere, while A0488 is tighter on idiom-cliché avoidance and prose economy.",
+"character_authenticity_insight": "A0493++",
+"interesting_original": "A0493+",
+"writing_quality": "A0493+",
+"coherence": "A0493+",
+"instruction_following": "A0493++",
+"world_and_atmosphere": "A0493+",
+"avoids_cliches": "A0488+",
+"avoids_verbosity": "A0488+",
+"avoids_poetic_overload": "A0493+"
+}

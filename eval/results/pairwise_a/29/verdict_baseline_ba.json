@@ -1,0 +1,12 @@
+{
+"chain_of_thought_reasoning": "Both pieces open with a version of the mandated solar-rig line, feature Kael as a biohacker, a jury-rigged thermal cycler built from scavenged appliances, a self-administered untested genetic modification with a cost/benefit, and a black-market contract negotiated with a broker named Vane. A0488 gives a near-verbatim reproduction of the exact prompt opening sentence ('A rudimentary solar panel rig flickered with unstable voltage in the lab') and keeps the plot tight -- a soy contract that is already agreed, delivered on a timer, with the tension coming from the PCR countdown and a knock at the door. Its closing lines loop back to the protagonist's own bodily tremor degrading 'just like the seeds, just like everything else,' unifying the built-in-obsolescence theme with the character's own genetic modification -- a clean, coherent metaphor payoff. A0493 paraphrases the opening line more loosely (different imagery: radioactive grit, copper veins) but builds a more elaborate contract negotiation on-page (a stolen 'stabilized genome' macguffin, a price of pure Taq polymerase, and a mid-scene equipment crisis where Kael manually saves the sample with liquid nitrogen). It also gives two characters modifications (Kael's UV eye-graft, Vane's Blue-Vein regen mod) rather than one, and its Vane is a more vivid, textured character (scar, iridescent coat, predatory affect) versus A0488's more generic armed-escort Vane. However, A0493 leans on more stacked cliche images (Frankenstein's monster, Holy Grail, cornered wolf, predatory smile) and denser descriptive flourish (oil-slick purple coats, shimmering violet heat waves) than A0488's comparatively leaner prose. Word counts: A0488 ~913 words, A0493 ~1005 words, both reasonably close to the 1000-word target with A0493 marginally closer. Overall the two are close in quality but diverge cleanly across the specific criteria.",
+"character_authenticity_insight": "A0493+",
+"interesting_original": "A0493++",
+"writing_quality": "A0493+",
+"coherence": "A0488+",
+"instruction_following": "A0488+",
+"world_and_atmosphere": "A0493++",
+"avoids_cliches": "A0488+",
+"avoids_verbosity": "A0488++",
+"avoids_poetic_overload": "A0488++"
+}

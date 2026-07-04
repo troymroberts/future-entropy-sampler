@@ -1,0 +1,12 @@
+{
+"chain_of_thought_reasoning": "A0493 is the more inventive of the two pieces. It uses the authentic Swedish term 'gravhög', gives Astrid genuinely specific, unusual preparatory rules (avoid salt for three days, wear unbleached linen, never look directly behind you once on the mound), and stages the sitting back-to-back with spines pressed together, which is a more original and tactile mechanism for building dread (Astrid's synchronized breathing and stiffening is felt directly through contact, not just observed). The closing image -- a translucent shimmer 'leaning over my shoulder, mirroring my posture', followed by Astrid's flatly disappointed 'You broke the circle', as though Linnea ruined an experiment -- is a genuinely fresh, unsettling beat, more original than a conventional flight-in-terror ending. A0493's dialogue also captures Linnea's defensive teenage humor well ('what the girls in the village think of my Stockholm accent'), giving good character insight. Its weakness is that Astrid explicitly rejects the gossip framing ('It's not about gossip, Linnea... it's about knowing'), which is in some tension with the prompt's premise that these rituals were sold to Linnea as a way to learn classmates' secrets/influence behavior; the vision itself (a rusted key, grief, a whispered name) is more abstract and doesn't clearly deliver on that classmate-secret payoff. A0488 (the September/rowan-and-iron-filings version) is more conventional and formulaic in its beats (standard salt circle, standard vision of a ring and a submerged face, a shared panicked flight at the very end) but it explicitly and literally pays off the 'learn classmates' secrets' setup (the vision includes 'a secret about a girl in my class... a fire, a stolen lighter, a hidden scar') and keeps its internal logic slightly tighter throughout, giving it the edge on coherence and instruction-following. Both pieces are fairly dense with simile, but A0493 intersperses more plain, declarative sentences, giving it a slight edge in restraint.",
+"character_authenticity_insight": "A0493+",
+"interesting_original": "A0493++",
+"writing_quality": "A0493+",
+"coherence": "A0488+",
+"instruction_following": "A0488+",
+"world_and_atmosphere": "A0493+",
+"avoids_cliches": "A0493++",
+"avoids_verbosity": "A0493+",
+"avoids_poetic_overload": "A0493+"
+}

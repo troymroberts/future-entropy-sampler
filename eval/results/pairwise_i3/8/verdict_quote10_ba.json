@@ -1,0 +1,12 @@
+{
+"chain_of_thought_reasoning": "Writer identities are swapped relative to the companion match, but the underlying two pieces are unchanged. A0493 here is the version ending with a kiss followed by the theft of Ben's wallet -- a punchy, unified payoff that literally pays off the title 'Stolen Moments in Roma': Alessandra steals both his heart and his wallet in the same closing beat, and the kleptomania thread seeded earlier (the stolen thimble) is what powers the final joke/gut-punch. This gives it a slight edge in coherence and instruction-following, since the ending integrates the specified 'penchant for kleptomania' detail directly into the romantic culmination rather than leaving it as a separate thread. A0488 here is the version ending with a given brass key -- a nicer thematic bookend on the map/guidebook motif ('for the first time in his life, he didn't want the map') and a more open, ambiguous close consistent with the prompt's 'or not, your choice' allowance, but it is a swerve away from the kleptomania motif (she gives rather than takes) and so ties back to the title less directly. Both pieces share an identical scene-break structure (near-miss, tour, theft, warning, rooftop) and very similar prose register, including comparable moderate-purple description of the Roman dusk, so this is a close call with modest margins throughout.",
+"character_authenticity_insight": "A0493+",
+"interesting_original": "A0488+",
+"writing_quality": "A0493+",
+"coherence": "A0493++",
+"instruction_following": "A0493+",
+"world_and_atmosphere": "A0488+",
+"avoids_cliches": "A0488+",
+"avoids_verbosity": "A0493+",
+"avoids_poetic_overload": "A0493+"
+}

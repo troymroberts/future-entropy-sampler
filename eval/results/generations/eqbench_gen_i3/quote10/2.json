@@ -1,0 +1,29 @@
+{
+ "config": "quote10",
+ "iteration": 3,
+ "prompt_id": "2",
+ "title": "The Lighthouse Keeper",
+ "category": "epistolary",
+ "writing_prompt": "The Lighthouse Keeper\n\nEpistolary Narrative: Write a story told entirely through a series of brief correspondences: telegrams or letters or emails between two characters. The correspondence should span several months or years, and reveal a gradually unfolding plot. Use distinct voices for each character, and include details that provide insight into their personalities and motivations. The story should build to an emotional climax, and the final letter should provide a satisfying resolution. The setting is a lighthouse keeper writing to his mother. He is working class and Scottish. He is struggling with the isolation of his posting. Write naturally and without cliches. Describe a specific challenge or hardship the lighthouse keeper faces in his daily life. 1000 words.",
+ "text": "October 12th, 1922\n\nDear Ma,\n\nGot settled in now. The tower is a sturdy thing, though the wind here doesn\u2019t just blow\u2014it pushes. It feels like the Atlantic is trying to shove the whole island back into the sea. \n\nThe rooms are small and smell of old salt and paraffin. I\u2019ve got my books and the radio, but the silence between the storms is the heaviest thing I\u2019ve ever had to carry. I miss the noise of the street, and the way the kettle whistles in your kitchen. \n\nDon\u2019t fret for me. I\u2019m eating well enough, though the tinned beef is a penance. Give my love to Auntie Jean.\n\nYour loving son,\nCallum\n\n***\n\nNovember 24th, 1922\n\nDear Ma,\n\nThe winter has come on fast. There is a particular kind of cold here that gets into the marrow of a man. It\u2019s not just the air; it\u2019s the damp that clings to everything. \n\nI\u2019ve been struggling with the gallery windows. The salt spray freezes them shut in a matter of hours, and I have to spend half my waking life hacking at the ice with a chisel just to keep the glass clear. If the light flickers or dims because of the frost, the ships are in peril. It\u2019s a strange thing, Ma\u2014to be the only soul for miles, yet responsible for a hundred lives I\u2019ll never meet.\n\nI find myself talking to the gulls. I think they think I\u2019m mad, but then again, I think they\u2019re arrogant.\n\nYours,\nCallum\n\n***\n\nJanuary 15th, 1923\n\nDear Ma,\n\nI had a dark spell this month. There were ten days where the fog was so thick I couldn\u2019t see the railing of the gallery, let alone the water. It felt as though the world had simply ceased to exist, leaving me floating in a grey void.\n\nI woke up one morning and couldn\u2019t remember the sound of your voice. I sat on the floor and tried to conjure the smell of the heather on the hills back home, but all I could smell was the oil and the brine. The isolation is a physical weight, Ma. It presses on the chest. I feel as though I am disappearing, becoming just another piece of the rock.\n\nI\u2019m keeping the light, though. I\u2019m keeping it for the sake of the men out there.\n\nLove,\nCallum\n\n***\n\nMarch 3rd, 1923\n\nDear Ma,\n\nA storm hit last week\u2014the worst I\u2019ve seen. The waves were coming over the lower gallery. I spent six hours in the lantern room, listening to the glass shudder. I thought for a moment the wind would simply pluck me from the tower like a dry leaf.\n\nBut something happened. In the middle of the gale, I saw a flare. A small, desperate spark of red against the black. I pushed the light to its limit, keeping the beam steady and true. By dawn, the rescue boats had found the wreck. They saved four men.\n\nWhen the rescue crew came to the island to refuel, one of the saved men looked at me\u2014really looked at me\u2014and thanked me. He didn't know my name, but he knew I was the one who kept the light. For the first time in months, I didn't feel like a ghost. I felt like a man.\n\nYour son,\nCallum\n\n***\n\nMay 12th, 1923\n\nDear Ma,\n\nThe gorse is blooming on the cliffs now. It\u2019s a bright, stubborn yellow that defies the salt.\n\nI\u2019ve realized that the silence isn't an enemy, Ma. It\u2019s a mirror. It shows you exactly who you are when there\u2019s no one around to tell you. I\u2019ve learned that I am stronger than I thought, and that I can find a kind of peace in the rhythm of the tides and the turning of the lens.\n\nI still miss you terribly, and I still hate the tinned beef, but I think I\u2019ve found my place here. I am the watcher. There is a dignity in that.\n\nLove always,\nCallum\n\n***\n\nAugust 20th, 1923\n\nDearest Ma,\n\nI\u2019m writing this from the shore. My relief has arrived, and I am heading home for my leave. \n\nI can see the steamer waiting in the bay, and the thought of the Highlands\u2014the green, deep, rolling hills and the smell of peat smoke\u2014makes my heart ache in the best possible way. I want to walk until my legs give out, just to feel the earth beneath me that doesn't shake with the tide.\n\nI\u2019m bringing you a piece of sea-glass I found on the beach; it\u2019s the color of a summer sky. \n\nI\u2019ll be walking through the door by Friday evening. Have the kettle on, Ma. I\u2019m coming home.\n\nYour loving son,\nCallum",
+ "usage": {
+  "prompt_tokens": 169,
+  "completion_tokens": 1089,
+  "total_tokens": 1258
+ },
+ "sampler": {
+  "alpha": 1.0,
+  "wave_amp": 0.0,
+  "wave_period": 60.0,
+  "topk": 20,
+  "topn": 30,
+  "min_p": 0.10000000149011612,
+  "temperature": 0.699999988079071,
+  "score_temp": 1.0,
+  "fe_mode": "quote",
+  "min_tokens": 0,
+  "boundary_steps": 0
+ },
+ "seconds": 44.7,
+ "finish_reason": "stop"
+}

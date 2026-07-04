@@ -1,0 +1,28 @@
+{
+  "arm": "every10",
+  "knobs": {
+    "alpha": 1.0,
+    "fe_mode": "every",
+    "seed": 104
+  },
+  "usage": {
+    "prompt_tokens": 193,
+    "completion_tokens": 5521,
+    "total_tokens": 5714
+  },
+  "sampler": {
+    "alpha": 1.0,
+    "wave_amp": 0.0,
+    "wave_period": 60.0,
+    "topk": 20,
+    "topn": 30,
+    "min_p": 0.05000000074505806,
+    "temperature": 1.0,
+    "score_temp": 1.0,
+    "fe_mode": "every",
+    "min_tokens": 4500,
+    "boundary_steps": 5521
+  },
+  "seconds": 652.0,
+  "finish_reason": "stop"
+}

@@ -1,0 +1,14 @@
+{
+  "arm": "uniform",
+  "knobs": {
+    "alpha": 1.0,
+    "score_temp": 50.0
+  },
+  "usage": {
+    "prompt_tokens": 101,
+    "completion_tokens": 2792,
+    "total_tokens": 2893
+  },
+  "seconds": 292.4,
+  "finish_reason": "stop"
+}

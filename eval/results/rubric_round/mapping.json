@@ -1,0 +1,162 @@
+{
+ "1": {
+  "R": "every10",
+  "S": "baseline",
+  "T": "quote10"
+ },
+ "2": {
+  "R": "baseline",
+  "S": "every10",
+  "T": "quote10"
+ },
+ "3": {
+  "R": "every10",
+  "S": "quote10",
+  "T": "baseline"
+ },
+ "4": {
+  "R": "quote10",
+  "S": "baseline",
+  "T": "every10"
+ },
+ "5": {
+  "R": "baseline",
+  "S": "quote10",
+  "T": "every10"
+ },
+ "6": {
+  "R": "quote10",
+  "S": "baseline",
+  "T": "every10"
+ },
+ "7": {
+  "R": "baseline",
+  "S": "every10",
+  "T": "quote10"
+ },
+ "8": {
+  "R": "quote10",
+  "S": "baseline",
+  "T": "every10"
+ },
+ "9": {
+  "R": "quote10",
+  "S": "baseline",
+  "T": "every10"
+ },
+ "10": {
+  "R": "every10",
+  "S": "baseline",
+  "T": "quote10"
+ },
+ "11": {
+  "R": "quote10",
+  "S": "every10",
+  "T": "baseline"
+ },
+ "12": {
+  "R": "every10",
+  "S": "quote10",
+  "T": "baseline"
+ },
+ "13": {
+  "R": "quote10",
+  "S": "baseline",
+  "T": "every10"
+ },
+ "14": {
+  "R": "every10",
+  "S": "baseline",
+  "T": "quote10"
+ },
+ "15": {
+  "R": "baseline",
+  "S": "every10",
+  "T": "quote10"
+ },
+ "16": {
+  "R": "every10",
+  "S": "baseline",
+  "T": "quote10"
+ },
+ "17": {
+  "R": "baseline",
+  "S": "quote10",
+  "T": "every10"
+ },
+ "18": {
+  "R": "quote10",
+  "S": "baseline",
+  "T": "every10"
+ },
+ "19": {
+  "R": "every10",
+  "S": "quote10",
+  "T": "baseline"
+ },
+ "20": {
+  "R": "every10",
+  "S": "baseline",
+  "T": "quote10"
+ },
+ "21": {
+  "R": "baseline",
+  "S": "quote10",
+  "T": "every10"
+ },
+ "22": {
+  "R": "quote10",
+  "S": "baseline",
+  "T": "every10"
+ },
+ "23": {
+  "R": "baseline",
+  "S": "every10",
+  "T": "quote10"
+ },
+ "24": {
+  "R": "every10",
+  "S": "quote10",
+  "T": "baseline"
+ },
+ "25": {
+  "R": "every10",
+  "S": "quote10",
+  "T": "baseline"
+ },
+ "26": {
+  "R": "baseline",
+  "S": "quote10",
+  "T": "every10"
+ },
+ "28": {
+  "R": "every10",
+  "S": "baseline",
+  "T": "quote10"
+ },
+ "29": {
+  "R": "every10",
+  "S": "quote10",
+  "T": "baseline"
+ },
+ "30": {
+  "R": "baseline",
+  "S": "quote10",
+  "T": "every10"
+ },
+ "31": {
+  "R": "every10",
+  "S": "baseline",
+  "T": "quote10"
+ },
+ "32": {
+  "R": "quote10",
+  "S": "baseline",
+  "T": "every10"
+ },
+ "33": {
+  "R": "every10",
+  "S": "quote10",
+  "T": "baseline"
+ }
+}
